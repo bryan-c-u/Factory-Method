@@ -1,0 +1,23 @@
+# Configuración del servidor
+server:
+  port: 8082 # Puerto donde correrá la aplicación
+  servlet:
+    context-path: /api  # Prefijo para todas las rutas (opcional)
+
+# Configuración de Spring
+spring:
+  application:
+    name: notificaciones-app  # Nombre de la aplicación
+  
+  # Configuración de logs (opcional)
+  output:
+    ansi:
+      enabled: always  # Colores en la consola
+
+# Configuración de logging
+logging:
+  level:
+    com.ejemplo.notificaciones: DEBUG  # Nivel de logs para nuestro paquete
+    org.springframework: INFO  # Nivel de logs para Spring
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} - %msg%n"  # Formato de los logs
